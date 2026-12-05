@@ -1,0 +1,6 @@
+{
+  "name": "AmarDokan — Modi Dokan Management",
+  "description": "Complete Bangladeshi grocery & modi dokan management web app with POS billing, Baki Khata, inventory tracking, Mahajan ledger, and daily cash register.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
